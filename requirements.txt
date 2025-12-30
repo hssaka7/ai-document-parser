@@ -1,0 +1,4 @@
+
+docling
+
+langchain-docling
